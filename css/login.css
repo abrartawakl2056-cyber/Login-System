@@ -25,3 +25,15 @@ body{
 .btn{
     width: 100px;
 }
+.message{
+    width: 50%;
+}
+@media (max-width: 768px) {
+    .message{
+        width: 75%;
+    }
+    .message h1{
+        font-size: 20px;
+    }
+  }
+  
